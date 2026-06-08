@@ -1,0 +1,27 @@
+localStorage.setItem(
+  "token",
+  response.accessToken
+);
+
+const token =
+  localStorage.getItem("token");
+
+ const mutation = useMutation({
+  mutationFn: addEmployee,
+}); 
+
+const updateMutation =
+  useMutation({
+    mutationFn: updateEmployee,
+  });
+
+  const deleteMutation =
+  useMutation({
+    mutationFn: deleteEmployee,
+  });
+
+  const logout = () => {
+  localStorage.removeItem("token");
+
+  navigate("/");
+};

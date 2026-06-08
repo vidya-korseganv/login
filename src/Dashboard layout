@@ -1,0 +1,12 @@
+----------------------------------
+ Navbar
+----------------------------------
+ Sidebar | Employee List
+         |
+         |
+----------------------------------
+components:
+Navbar.tsx
+Sidebar.tsx
+Employees.tsx
+EmployeeCard.tsx

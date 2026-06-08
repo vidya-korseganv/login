@@ -1,0 +1,29 @@
+src
+│
+├── api
+│   └── employeeApi.ts
+│
+├── components
+│   ├── Navbar.tsx
+│   ├── Sidebar.tsx
+│   ├── EmployeeCard.tsx
+│
+├── context
+│   └── AuthContext.tsx
+│
+├── hooks
+│   └── useAuth.ts
+│
+├── pages
+│   ├── Login.tsx
+│   ├── Dashboard.tsx
+│   ├── Employees.tsx
+│
+├── routes
+│   └── ProtectedRoute.tsx
+│
+├── services
+│   └── axiosInstance.ts
+│
+├── App.tsx
+└── main.tsx
